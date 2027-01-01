@@ -18,5 +18,6 @@ int main(void) {
 
   // CHECK: PASS
   printf("PASS\n");
+  printf("Verifeid b/w compact..");
   return 0;
 }
